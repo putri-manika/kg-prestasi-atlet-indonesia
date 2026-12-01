@@ -11,12 +11,5 @@ Membangun knowledge graph heterogen dari data peraih medali PON (2012, 2016, 202
 ## Sumber data
 Wikipedia berbahasa Indonesia dan Inggris, diambil lewat MediaWiki API pada 1 Desember 2026. Lisensi teks CC BY-SA. Data pendukung dari Wikidata.
 
-## Struktur repositori
-- data/raw/ : data mentah hasil pengambilan
-- data/processed/ : data bersih (menyusul)
-- notebooks/ : notebook pengambilan, pembersihan, EDA, dan pemodelan
-- outputs/ : visualisasi mentah
-- docs/ : proposal
-
 ## Keterbatasan
 Data hanya memuat peraih medali. Atlet dicocokkan lewat nama (tanpa ID).
